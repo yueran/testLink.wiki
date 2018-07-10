@@ -1,7 +1,7 @@
-Install xmapp, setup testLink.
+1. Install xmapp, setup testLink.
 http://roadtoautomation.blogspot.com/2013/09/how-to-install-and-setup-testlink-on.html
 
-Export database from source testlink Server:
+2. Export database from source testlink Server:
 #!/bin/bash
 set datestr=%date:~0,2%%date:~3,2%%date:~6,4% 
 echo %datestr% 
